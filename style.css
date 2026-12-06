@@ -4,3 +4,19 @@
   margin: 0;
   box-sizing: border-box;
 }
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-height: 10vh;
+  background-color: #cee0f4;
+}
+main {
+  background-color: #e8f0fa;
+  max-height: 90vh;
+}
+footer {
+  background-color: #cee0f4;
+  max-height: 10vh;
+}
