@@ -17,6 +17,30 @@ main {
   height: 90vh;
 }
 
+/* H1 animation rgb */
+h1 {
+  animation: h1 10s ease-in-out infinite alternate;
+}
+
+@keyframes h1 {
+  0% {
+    color: red;
+  }
+  25% {
+    color: green;
+  }
+  50% {
+    color: blue;
+  }
+  75% {
+    color: magenta;
+  }
+  100% {
+    color: orange;
+  }
+}
+
+/* Image moving around on the screen */
 .animation-image-box {
   display: flex;
   align-items: center;
@@ -89,7 +113,7 @@ a:hover {
 
 a:active {
   transform: scale(1.3);
-  rotate: -50deg;
+  rotate: -100deg;
   background-color: red;
   color: white;
 }
