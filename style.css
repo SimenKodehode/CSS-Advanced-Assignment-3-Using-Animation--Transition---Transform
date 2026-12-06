@@ -9,14 +9,48 @@ header {
   display: flex;
   align-items: center;
   justify-content: center;
-  max-height: 10vh;
+  height: 5vh;
   background-color: #cee0f4;
 }
 main {
   background-color: #e8f0fa;
-  max-height: 90vh;
+  height: 90vh;
 }
+
+.animation-image-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.animation-image {
+  height: 25rem;
+  border-radius: 1rem;
+  margin: 1rem;
+  animation: animation-image 5s ease-in-out infinite alternate;
+}
+
+@keyframes animation-image {
+  0% {
+    transform: translate(0px, 0px);
+  }
+  25% {
+    transform: translate(300px, 100px);
+  }
+  50% {
+    transform: translate(-200px, -50px);
+    scale: 0.7;
+  }
+  75% {
+    transform: translate(0, -50px);
+    scale: 1.2;
+    rotate: 400deg;
+  }
+  100% {
+    transform: translate(0, 50px);
+  }
+}
+
 footer {
   background-color: #cee0f4;
-  max-height: 10vh;
+  height: 5vh;
 }
